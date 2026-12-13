@@ -63,7 +63,8 @@ export default function VisitPage() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href={`https://maps.google.com/?q=${encodeURIComponent(`${SITE.name}, ${SITE.address}`)}`}
+                // The address alone: a search for the name plus the address can open a list, or somebody else.
+                href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(SITE.address)}`}
                 target="_blank"
                 rel="noopener"
                 className="rounded-sm bg-red px-7 py-4 font-sans text-sm uppercase tracking-[0.14em] text-cream-light transition-colors hover:bg-red-deep"
